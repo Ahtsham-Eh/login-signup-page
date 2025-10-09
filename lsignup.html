@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="/asserts/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script type="text/javascript" src="/asserts/login.js" defer></script>
+</head>
+
+<body>
+    <div class="container"></div>
+    <header>
+        <h1>Logo.</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Product</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <button class="header-button">Log-In</button>
+        <div class="burger"><i class="fa-solid fa-bars"></i></div>
+    </header>
+    <div class="container2">
+        <div class="box">
+            <form id="form">
+                <h1 class="formheading">SIGN UP</h1>
+                <div id="errors">
+                    <p id="namereq">Name is required!</p>
+                    <p id="emailreq">Email is required!</p>
+                    <p id="passreq">Choose a password!</p>
+                    <p id="repassreq">Confirm the password!</p>
+                    <p id="match">Password does not match!</p>
+                    <p id="long">Password must be atleast 8 characters long!</p>
+                </div>
+                <input id="name" type="text" placeholder="Enter Your Name">
+                <input id="email" type="email" placeholder="Enter Your Email">
+                <input id="pass" type="password" placeholder="Choose a Password">
+                <input id="repass" type="password" placeholder="Repeat the Password">
+                <button id="button" type="submit" class="submit">Submit</button>
+                <p class="textlast">Don't have an account?<a href="/login.html" target="_blank">LogIn</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
