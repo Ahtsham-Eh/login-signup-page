@@ -155,7 +155,7 @@ form {
   flex-direction: column;
   flex-wrap: wrap;
   align-items: center;
-  gap: 5%;
+  gap: 2.5%;
 }
 .formheading {
   text-align: center;
